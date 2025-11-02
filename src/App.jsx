@@ -8,6 +8,7 @@ import Products from "./pages/Products";
 import Gallery from "./pages/Gallery";
 import Feedback from "./pages/Feedback";
 import Enquiry from "./pages/Enquiry";
+import Payment from "./pages/Payment";
 import './App.css'
 function App() {
   return (
@@ -20,8 +21,7 @@ function App() {
         <Route path="/gallery" element={<Gallery />} />
         <Route path="/feedback" element={<Feedback />} />
         <Route path="/enquiry" element={<Enquiry />} />
-        {/* Payment placeholder */}
-        <Route path="/payment" element={<div className="p-6">Payment coming soon...</div>} />
+        <Route path="/payment" element={<Payment />} />
       </Routes>
     </Router>
   );
